@@ -1,13 +1,13 @@
 {
     "ticker": "SPY",
-    "rsi_2_below_30": 0,
+    "rsi_2_below_30": 1,
     "three_lower_closes": 0,
-    "above_sma200": 1,
+    "above_sma200": 0,
     "metrics": {
-        "last_close": 739.18,
-        "rsi2": 90.58,
-        "sma200": 732.18,
-        "news": "Stock Market: Will S&P 500 Open Up or Down Today?"
+        "last_close": 728.08,
+        "rsi2": 13.13,
+        "sma200": 732.42,
+        "news": "Buying SPY At Once Won 38 Of 47 Dips"
     },
-    "updated_at": "2026-12-04T10:37:01Z"
+    "updated_at": "2026-12-05T02:52:24Z"
 }
