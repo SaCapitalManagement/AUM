@@ -1,13 +1,13 @@
 {
     "ticker": "SPY",
-    "rsi_2_below_30": 1,
+    "rsi_2_below_30": 0,
     "three_lower_closes": 0,
     "above_sma200": 0,
     "metrics": {
-        "last_close": NaN,
-        "rsi2": 3.61,
-        "sma200": NaN,
-        "news": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus"
+        "last_close": 719.14,
+        "rsi2": 87.32,
+        "sma200": 733.66,
+        "news": "The Dow\u2019s ETF Pays Monthly. Its Checks Range From $0.11 to $1.41 a Share, and That Matters for Retirees"
     },
-    "updated_at": "2026-12-17T01:45:31Z"
+    "updated_at": "2026-12-18T00:26:28Z"
 }
