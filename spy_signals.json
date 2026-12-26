@@ -2,12 +2,12 @@
     "ticker": "SPY",
     "rsi_2_below_30": 0,
     "three_lower_closes": 0,
-    "above_sma200": 0,
+    "above_sma200": 1,
     "metrics": {
-        "last_close": NaN,
-        "rsi2": 85.67,
-        "sma200": NaN,
-        "news": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus"
+        "last_close": 740.23,
+        "rsi2": 92.89,
+        "sma200": 732.85,
+        "news": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50"
     },
-    "updated_at": "2026-12-25T01:14:18Z"
+    "updated_at": "2026-12-26T01:04:16Z"
 }
