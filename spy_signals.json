@@ -2,12 +2,12 @@
     "ticker": "SPY",
     "rsi_2_below_30": 0,
     "three_lower_closes": 0,
-    "above_sma200": 1,
+    "above_sma200": 0,
     "metrics": {
-        "last_close": 738.58,
+        "last_close": NaN,
         "rsi2": 72.16,
-        "sma200": 733.25,
-        "news": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus"
+        "sma200": NaN,
+        "news": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus"
     },
-    "updated_at": "2026-12-29T03:37:18Z"
+    "updated_at": "2026-12-30T01:50:40Z"
 }
