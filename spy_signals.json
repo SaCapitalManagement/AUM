@@ -1,13 +1,13 @@
 {
     "ticker": "SPY",
-    "rsi_2_below_30": 0,
+    "rsi_2_below_30": 1,
     "three_lower_closes": 0,
     "above_sma200": 0,
     "metrics": {
         "last_close": NaN,
-        "rsi2": 44.41,
+        "rsi2": 13.8,
         "sma200": NaN,
-        "news": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus"
+        "news": "Roth Conversions: Your Tax Bracket Is Only A Start"
     },
-    "updated_at": "2026-12-31T01:39:33Z"
+    "updated_at": "2027-01-01T01:52:10Z"
 }
