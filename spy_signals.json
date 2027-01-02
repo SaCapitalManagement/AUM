@@ -1,13 +1,13 @@
 {
     "ticker": "SPY",
     "rsi_2_below_30": 1,
-    "three_lower_closes": 0,
+    "three_lower_closes": 1,
     "above_sma200": 0,
     "metrics": {
-        "last_close": NaN,
-        "rsi2": 13.8,
-        "sma200": NaN,
-        "news": "Roth Conversions: Your Tax Bracket Is Only A Start"
+        "last_close": 723.41,
+        "rsi2": 6.05,
+        "sma200": 734.29,
+        "news": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000"
     },
-    "updated_at": "2027-01-01T01:52:10Z"
+    "updated_at": "2027-01-02T01:56:19Z"
 }
